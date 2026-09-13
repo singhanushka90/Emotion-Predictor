@@ -1,6 +1,6 @@
 <div align="center">😊 Emotion Prediction AI
 
-AI-Powered Emotion Detection using 
+AI-Powered Emotion Detection
 
 <p align="center"><img src="https://img.shields.io/badge/Python-3.11-blue?style=for-the-badge&logo=python"/><img src="https://img.shields.io/badge/Machine%20Learning-Emotion%20Detection-green?style=for-the-badge"/><img src="https://img.shields.io/badge/Streamlit-Web%20App-red?style=for-the-badge&logo=streamlit"/><img src="https://img.shields.io/badge/Scikit--Learn-ML-orange?style=for-the-badge"/></p>---
 
