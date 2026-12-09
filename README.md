@@ -179,7 +179,7 @@ Through this project:
 
 👩‍💻 Author
 
-<div align="center">Anushka Singhaniya
+<div align="center">Anushka Singh
 
 AI & Data Science Student
 
